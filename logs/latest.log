@@ -1,0 +1,1174 @@
+[19:51:05] [Client thread/INFO]: Setting user: Jerocito
+[19:51:05] [Client thread/INFO]: (Session ID is token:0:00000000000000000000000000000000)
+[19:51:06] [Client thread/INFO]: LWJGL Version: 2.9.4
+[19:51:07] [Client thread/INFO]: Reloading ResourceManager: Default
+[19:51:07] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:51:08] [Thread-6/INFO]: Initializing LWJGL OpenAL
+[19:51:08] [Thread-6/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[19:51:08] [Thread-6/INFO]: OpenAL initialized.
+[19:51:08] [Sound Library Loader/INFO]: Sound engine started
+[19:51:14] [Client thread/INFO]: Created: 512x512 textures-atlas
+[19:51:21] [Client thread/INFO]: Connecting to mc.universocraft.com, 25565
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:22] [Client thread/INFO]: [CHAT] UC » Estamos verificando tu cliente, por favor espera...
+[19:51:28] [Client thread/INFO]: Connecting to mc.universocraft.com, 25565
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/FATAL]: Error executing task
+java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: 257
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:192) ~[?:1.8.0_51]
+	at g.a(SourceFile:45) [1.8.8.jar:?]
+	at ave.av(SourceFile:881) [1.8.8.jar:?]
+	at ave.a(SourceFile:325) [1.8.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:124) [1.8.8.jar:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: 257
+	at amy.a(SourceFile:976) ~[1.8.8.jar:?]
+	at bcy.a(SourceFile:464) ~[1.8.8.jar:?]
+	at go.a(SourceFile:54) ~[1.8.8.jar:?]
+	at go.a(SourceFile:12) ~[1.8.8.jar:?]
+	at fh$1.run(SourceFile:13) ~[1.8.8.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) ~[?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) ~[?:1.8.0_51]
+	at g.a(SourceFile:44) ~[1.8.8.jar:?]
+	... 3 more
+[19:51:30] [Client thread/INFO]: [CHAT] UC » Estamos verificando tu cliente, por favor espera...
+[19:51:32] [Client thread/INFO]: [CHAT] UC » Estamos verificando tu cliente, por favor espera...
+[19:51:32] [Client thread/INFO]: [CHAT] UC » Introduce el código de la imagen en el chat.
+[19:51:35] [Client thread/INFO]: [CHAT] UC » Introduce el código de la imagen en el chat.
+[19:51:37] [Client thread/INFO]: [CHAT] UC » Introduce el código de la imagen en el chat.
+[19:51:40] [Client thread/INFO]: [CHAT] UC » Introduce el código de la imagen en el chat.
+[19:51:41] [Client thread/INFO]: [CHAT] UC » ¡Has pasado el test antibot correctamente! :)
+[19:51:41] [Client thread/INFO]: [CHAT] Cuenta » ¡Inicia sesión! /login <tucontraseña>
+[19:51:49] [Client thread/INFO]: [CHAT] Cuenta » Contraseña incorrecta.
+[19:51:55] [Client thread/INFO]: [CHAT] Cuenta » Has iniciado sesión correctamente.
+[19:51:55] [Client thread/INFO]: [CHAT]  
+[19:51:55] [Client thread/INFO]: [CHAT] Seguridad de tu contraseña
+[19:51:55] [Client thread/INFO]: [CHAT]  
+[19:51:55] [Client thread/INFO]: [CHAT] Hemos comprobado el nivel de seguridad de tu
+[19:51:55] [Client thread/INFO]: [CHAT] contraseña y te recomendamos cambiarla para que:
+[19:51:55] [Client thread/INFO]: [CHAT]  
+[19:51:55] [Client thread/INFO]: [CHAT] [?] Incluya al menos 8 caracteres.
+[19:51:55] [Client thread/INFO]: [CHAT] [?] Tenga uno o más números.
+[19:51:55] [Client thread/INFO]: [CHAT] [?] Incluya al menos una mayúscula y una minúscula.
+[19:51:55] [Client thread/INFO]: [CHAT]  
+[19:51:55] [Client thread/INFO]: [CHAT] (Puedes cambiar tu contraseña con el comando /changepass)
+[19:51:55] [Client thread/INFO]: [CHAT]  
+[19:51:56] [Client thread/INFO]: [CHAT] 
+[19:51:56] [Client thread/INFO]: [CHAT] [Uni] Recompensas: Hola Jerocito, tengo 8 recompensas para ti... ven a reclamarlas.
+[19:51:56] [Client thread/INFO]: [CHAT] 
+[19:52:03] [Client thread/INFO]: [CHAT] Expulsado mientras se conectaba a bedwars-lobby-4: §cEl servidor esta lleno. §rCompra tu rango ahora en §ehttp://tienda.universocraft.com §cy no esperes para entrar.
+[19:52:06] [Client thread/INFO]: [CHAT] El servidor esta lleno. Compra tu rango ahora en http://tienda.universocraft.com y no esperes para entrar.
+[19:52:13] [Client thread/INFO]: [CHAT] ¡Jerocito se ha unido (11/12)!
+[19:52:20] [Client thread/INFO]: [CHAT] ¡SebasDiff se ha unido (12/12)!
+[19:52:20] [Client thread/INFO]: [CHAT] ¡Se ha llenado la arena!, ahora iniciará en 10s.
+[19:52:20] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 10 segundo(s)!
+[19:52:21] [Client thread/INFO]: [CHAT] [0] [Usu] Dibujee: ya fue, de a 3
+[19:52:25] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 5 segundo(s)!
+[19:52:26] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 4 segundo(s)!
+[19:52:27] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 3 segundo(s)!
+[19:52:28] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 2 segundo(s)!
+[19:52:29] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 1 segundo(s)!
+[19:52:30] [Client thread/INFO]: [CHAT] ???????????????????????????????????????????????????????????????????????????
+[19:52:30] [Client thread/INFO]: [CHAT]                                    BedWars
+[19:52:30] [Client thread/INFO]: [CHAT] 
+[19:52:30] [Client thread/INFO]: [CHAT]       Protege tu cama y destruye camas enemigas.
+[19:52:30] [Client thread/INFO]: [CHAT]  Consigue mejoras para ti y para tu equipo consiguiendo
+[19:52:30] [Client thread/INFO]: [CHAT]  Hierro, Oro, Esmeralda, y Diamantes de los generadores
+[19:52:30] [Client thread/INFO]: [CHAT]          para acceder a importantes mejoras.
+[19:52:30] [Client thread/INFO]: [CHAT] 
+[19:52:30] [Client thread/INFO]: [CHAT] ???????????????????????????????????????????????????????????????????????????
+[19:52:30] [Client thread/INFO]: [CHAT]  
+[19:52:30] [Client thread/INFO]: [CHAT] » ¡vyhi activó x4 Unicoins & Experiencia en este juego por activar un multiplicador! Agradelece y obtén recompensas dando click a este mensaje. Compra multiplicadores globales en https://universocraft.com/boosters
+[19:52:30] [Client thread/INFO]: [CHAT]  
+[19:52:51] [Client thread/INFO]: [CHAT] [!] Puedes cambiarte de skin con el comando /skin <nombredelaskin>
+[19:52:53] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[19:52:54] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:52:54] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:52:54] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:52:54] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:52:54] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:52:55] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:53:27] [Client thread/INFO]: [CHAT] ¡Dibujee fue brutalmente asesinado por REOV2!
+[19:53:30] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[19:53:34] [Client thread/INFO]: [CHAT] ¡JaviMas11 fue empujado al vacío por camilo_enzo!
+[19:53:48] [Client thread/INFO]: [CHAT] ¡REOV2 fue empujado al vacío por Dibujee!
+[19:53:50] [Client thread/INFO]: [CHAT]  
+[19:53:50] [Client thread/INFO]: [CHAT] CAMA DESTRUIDA » Tu cama ha sido destruida por SebasDiff!
+[19:53:50] [Client thread/INFO]: [CHAT]  
+[19:54:02] [Client thread/INFO]: [CHAT] ¡Jerocito se cayó al vacío! MUERTE FINAL!
+[19:54:02] [Client thread/INFO]: [CHAT] ¡Has sido eliminado!
+[19:54:02] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[19:54:02] [Client thread/INFO]: [CHAT]  
+[19:54:02] [Client thread/INFO]: [CHAT]                       Jugar de nuevo - Salir
+[19:54:02] [Client thread/INFO]: [CHAT]  
+[19:54:02] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[19:54:04] [Client thread/INFO]: [CHAT] ¡Jerocito se ha unido (11/16)!
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 274392, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 274392, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 274392, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Chunk Batcher 1/WARN]: Biome ID is out of bounds: 152122, defaulting to 0 (Ocean)
+[19:54:05] [Client thread/INFO]: [CHAT] ¡ahjz se ha unido (12/16)!
+[19:54:12] [Client thread/INFO]: [CHAT] ¡RIP_WOW se ha unido (13/16)!
+[19:54:12] [Client thread/INFO]: [CHAT] ¡princess_kattyXD se ha unido (14/16)!
+[19:54:12] [Client thread/INFO]: [CHAT] ¡Sjd40pro se ha unido (15/16)!
+[19:54:14] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 20 segundo(s)!
+[19:54:18] [Client thread/INFO]: [CHAT] ¡sergei2828 se ha unido (16/16)!
+[19:54:19] [Client thread/INFO]: [CHAT] ¡Se ha llenado la arena!, ahora iniciará en 10s.
+[19:54:19] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 10 segundo(s)!
+[19:54:24] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 5 segundo(s)!
+[19:54:25] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 4 segundo(s)!
+[19:54:26] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 3 segundo(s)!
+[19:54:27] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 2 segundo(s)!
+[19:54:28] [Client thread/INFO]: [CHAT] ¡El juego comenzara en 1 segundo(s)!
+[19:54:29] [Client thread/INFO]: [CHAT] ???????????????????????????????????????????????????????????????????????????
+[19:54:29] [Client thread/INFO]: [CHAT]                                    BedWars
+[19:54:29] [Client thread/INFO]: [CHAT] 
+[19:54:29] [Client thread/INFO]: [CHAT]       Protege tu cama y destruye camas enemigas.
+[19:54:29] [Client thread/INFO]: [CHAT]  Consigue mejoras para ti y para tu equipo consiguiendo
+[19:54:29] [Client thread/INFO]: [CHAT]  Hierro, Oro, Esmeralda, y Diamantes de los generadores
+[19:54:29] [Client thread/INFO]: [CHAT]          para acceder a importantes mejoras.
+[19:54:29] [Client thread/INFO]: [CHAT] 
+[19:54:29] [Client thread/INFO]: [CHAT] ???????????????????????????????????????????????????????????????????????????
+[19:54:29] [Client thread/INFO]: [CHAT]  
+[19:54:29] [Client thread/INFO]: [CHAT] » ¡vyhi activó x4 Unicoins & Experiencia en este juego por activar un multiplicador! Agradelece y obtén recompensas dando click a este mensaje. Compra multiplicadores globales en https://universocraft.com/boosters
+[19:54:29] [Client thread/INFO]: [CHAT]  
+[19:54:48] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[19:54:48] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:54:48] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:54:48] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:54:49] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:55:29] [Client thread/INFO]: [CHAT] ¡Sjd40pro se cayó al vacío!
+[19:55:30] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[19:55:31] [Client thread/INFO]: [CHAT] sergei2828 ha comprado la mejora Espadas Afiladas.
+[19:55:39] [Client thread/INFO]: [CHAT]  
+[19:55:39] [Client thread/INFO]: [CHAT] CAMA DESTRUIDA » ¡La cama del equipo Rojo ha sido destruida por By_Yarit!
+[19:55:39] [Client thread/INFO]: [CHAT]  
+[19:55:42] [Client thread/INFO]: [CHAT] ¡RIP_WOW se cayó al vacío!
+[19:55:43] [Client thread/INFO]: [CHAT] ¡By_Yarit fue brutalmente asesinado por Lvzyy777!
+[19:55:51] [Client thread/INFO]: [CHAT] [!] Personaliza tu cuenta con más de 280 iconos exclusivos y tags personalizados a través de los comandos /tags e /iconos. Desbloquéalo en la tienda: tienda.universocraft.com
+[19:55:56] [Client thread/ERROR]: Item entity 41110 has no item?!
+[19:55:56] [Client thread/ERROR]: Item entity 41110 has no item?!
+[19:55:56] [Client thread/ERROR]: Item entity 41110 has no item?!
+[19:55:58] [Client thread/INFO]: [CHAT] ¡Sparkle02 no resistió los ataques de Lvzyy777!
+[19:56:24] [Client thread/INFO]: [CHAT] sergei2828 ha comprado la mejora Armadura Reforzada I.
+[19:56:25] [Client thread/INFO]: [CHAT] sergei2828 ha comprado la mejora Piscina de Salud.
+[19:56:25] [Client thread/INFO]: [CHAT] sergei2828 ha activado la trampa Trampa de Fatiga Minera.
+[19:56:25] [Client thread/INFO]: [CHAT] ¡By_Yarit ha sido asesinado por Lvzyy777!
+[19:56:30] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[19:56:59] [Client thread/INFO]: [CHAT] ¡RIP_WOW fue brutalmente asesinado por xFxmboyCheater!
+[19:57:09] [Client thread/INFO]: [CHAT] Has comprado el objeto: Obsidiana.
+[19:57:09] [Client thread/INFO]: [CHAT] ¡Sparkle02 fue empujado al vacío por Lvzyy777!
+[19:57:09] [Client thread/INFO]: [CHAT] Has comprado el objeto: Obsidiana.
+[19:57:09] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 Esmeraldas para poder comprar este objeto!
+[19:57:10] [Client thread/ERROR]: Item entity 45589 has no item?!
+[19:57:10] [Client thread/ERROR]: Item entity 45589 has no item?!
+[19:57:10] [Client thread/ERROR]: Item entity 45589 has no item?!
+[19:57:14] [Client thread/INFO]: [CHAT] ¡ahjz se cayó al vacío!
+[19:57:16] [Client thread/INFO]: [CHAT]  
+[19:57:16] [Client thread/INFO]: [CHAT] CAMA DESTRUIDA » ¡La cama del equipo Amarillo ha sido destruida por bony22!
+[19:57:16] [Client thread/INFO]: [CHAT]  
+[19:57:23] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[19:57:23] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:57:24] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:57:24] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:57:24] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:57:25] [Client thread/INFO]: [CHAT] ¡Lvzyy777 ha sido asesinado por Sparkle02! MUERTE FINAL!
+[19:57:28] [Client thread/INFO]: [CHAT] ¡mafle25 se cayó al vacío! MUERTE FINAL!
+[19:57:30] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[19:57:34] [Client thread/INFO]: [CHAT] ¡TRAMPA ACTIVADA!
+[19:57:34] [Client thread/INFO]: [CHAT] ¡Chisellxd fue empujado desde muy alto por By_Yarit! MUERTE FINAL!
+[19:57:37] [Client thread/INFO]: [CHAT]  
+[19:57:37] [Client thread/INFO]: [CHAT] CAMA DESTRUIDA » Tu cama ha sido destruida por MonkeyDFlowers!
+[19:57:37] [Client thread/INFO]: [CHAT]  
+[19:57:39] [Client thread/INFO]: [CHAT] ¡sergei2828 fue empujado al vacío por RIP_WOW! MUERTE FINAL!
+[19:57:45] [Client thread/INFO]: [CHAT] ¡Sjd40pro pensó que era un buen momento de morir a manos de bony22! MUERTE FINAL!
+[19:57:53] [Client thread/INFO]: [CHAT] ¡nere900 no resistió los ataques de MonkeyDFlowers! MUERTE FINAL!
+[19:57:57] [Client thread/INFO]: [CHAT] ¡MonkeyDFlowers se cayó al vacío!
+[19:58:29] [Client thread/INFO]: [CHAT] bony22 ha comprado la mejora Armadura Reforzada II.
+[19:58:30] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[19:58:42] [Client thread/INFO]: [CHAT] [E] [93] [Usu] bony22: yo voy
+[19:58:51] [Client thread/INFO]: [CHAT] [!] Visita tus estadísticas públicas en UniversoCraft desde: stats.universocraft.com/jugador/Jerocito
+[19:59:02] [Client thread/INFO]: [CHAT] ¡No puedes colocar bloques aquí!
+[19:59:03] [Client thread/INFO]: [CHAT] ¡MonkeyDFlowers fue empujado al vacío por xFxmboyCheater!
+[19:59:03] [Client thread/INFO]: [CHAT] ¡By_Yarit no resistió los ataques de xFxmboyCheater! MUERTE FINAL!
+[19:59:29] [Client thread/INFO]: [CHAT] ¡ahjz fue brutalmente asesinado por bony22!
+[19:59:30] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[19:59:44] [Client thread/INFO]: [CHAT] Has comprado el objeto: Bola de fuego.
+[19:59:44] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:59:45] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:59:45] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:59:45] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[19:59:49] [Client thread/INFO]: [CHAT] Has comprado el objeto: Espada de Hierro.
+[19:59:49] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[19:59:50] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Hierro para poder comprar este objeto!
+[20:00:24] [Client thread/INFO]: [CHAT] ¡Sparkle02 pensó que era un buen momento de morir a manos de xFxmboyCheater! MUERTE FINAL!
+[20:00:24] [Client thread/INFO]: [CHAT]  
+[20:00:24] [Client thread/INFO]: [CHAT] EQUIPO ELIMINADO » El equipo Amarillo ha sido eliminado.
+[20:00:24] [Client thread/INFO]: [CHAT]  
+[20:00:25] [Client thread/INFO]: [CHAT] ¡MonkeyDFlowers ha sido asesinado por xFxmboyCheater!
+[20:00:30] [Client thread/INFO]: [CHAT] Los generadores de Diamante han sido mejorados al nivel II
+[20:00:31] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[20:00:31] [Client thread/INFO]: [CHAT] Has subido al Nivel 13.
+[20:01:06] [Client thread/INFO]: [CHAT] ¡princess_kattyXD se cayó al vacío!
+[20:01:08] [Client thread/INFO]: [CHAT] Has comprado el objeto: Poción de Invisibilidad (30 segundos).
+[20:01:14] [Client thread/INFO]: [CHAT] Has comprado el objeto: Manzana Dorada.
+[20:01:15] [Client thread/INFO]: [CHAT] Has comprado el objeto: Manzana Dorada.
+[20:01:15] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 3 de Oro para poder comprar este objeto!
+[20:01:15] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 3 de Oro para poder comprar este objeto!
+[20:01:25] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[20:01:26] [Client thread/INFO]: [CHAT] Has comprado el objeto: Bola de fuego.
+[20:01:31] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[20:01:51] [Client thread/INFO]: [CHAT] [!] Entra a nuestro chat oficial de Discord para hacer amigos y recibir ayuda de la comunidad si la necesitas: discord.gg/universocraft
+[20:01:52] [Client thread/INFO]: [CHAT] Has comprado el objeto: Pico I.
+[20:01:53] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 10 de Hierro para poder comprar este objeto!
+[20:01:53] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 10 de Hierro para poder comprar este objeto!
+[20:01:53] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 10 de Hierro para poder comprar este objeto!
+[20:01:53] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 10 de Hierro para poder comprar este objeto!
+[20:01:53] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 10 de Hierro para poder comprar este objeto!
+[20:02:04] [Client thread/ERROR]: Item entity 62395 has no item?!
+[20:02:05] [Client thread/INFO]: [CHAT] Has comprado el objeto: Pico II.
+[20:02:05] [Client thread/INFO]: [CHAT] Has comprado el objeto: Pico III.
+[20:02:05] [Client thread/INFO]: [CHAT] Has comprado el objeto: Pico IV.
+[20:02:05] [Client thread/INFO]: [CHAT] ¡Ya has comprado el máximo nivel de este objeto!
+[20:02:10] [Client thread/INFO]: [CHAT] Has comprado el objeto: Manzana Dorada.
+[20:02:10] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[20:02:11] [Client thread/INFO]: [CHAT] ¡bony22 fue empujado desde muy alto por ahjz! MUERTE FINAL!
+[20:02:31] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[20:02:48] [Client thread/INFO]: [CHAT] ¡princess_kattyXD no resistió los ataques de xFxmboyCheater!
+[20:02:54] [Client thread/INFO]: [CHAT]  
+[20:02:54] [Client thread/INFO]: [CHAT] CAMA DESTRUIDA » ¡La cama del equipo Azul ha sido destruida por xFxmboyCheater!
+[20:02:54] [Client thread/INFO]: [CHAT]  
+[20:02:54] [Client thread/INFO]: [CHAT] ¡MonkeyDFlowers pensó que era un buen momento de morir a manos de Yper6930! MUERTE FINAL!
+[20:02:56] [Client thread/INFO]: [CHAT] ¡RIP_WOW fue brutalmente asesinado por xFxmboyCheater! MUERTE FINAL!
+[20:02:58] [Client thread/INFO]: [CHAT] ¡princess_kattyXD ha sido asesinado por xFxmboyCheater! MUERTE FINAL!
+[20:03:04] [Client thread/INFO]: [CHAT] ¡ahjz se ha desconectado! MUERTE FINAL!
+[20:03:31] [Client thread/INFO]: [CHAT] +100 Experiencia (x4 por vyhi) (Tiempo Jugado)
+[20:03:39] [Client thread/INFO]: [CHAT] Has comprado el objeto: Poción de Invisibilidad (30 segundos).
+[20:03:39] [Client thread/INFO]: [CHAT] Has comprado el objeto: Poción de Invisibilidad (30 segundos).
+[20:03:39] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 2 Esmeraldas para poder comprar este objeto!
+[20:03:41] [Client thread/INFO]: [CHAT] Has comprado el objeto: Bola de fuego.
+[20:03:42] [Client thread/INFO]: [CHAT] Has comprado el objeto: Lana.
+[20:03:44] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[20:03:45] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[20:03:45] [Client thread/INFO]: [CHAT] Has comprado el objeto: TNT.
+[20:03:45] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Oro para poder comprar este objeto!
+[20:03:45] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Oro para poder comprar este objeto!
+[20:03:45] [Client thread/INFO]: [CHAT] ¡Te faltan exactamente 4 de Oro para poder comprar este objeto!
+[20:03:57] [Client thread/INFO]: [CHAT] ¡Jerocito pensó que era un buen momento de morir a manos de xFxmboyCheater! MUERTE FINAL!
+[20:03:57] [Client thread/INFO]: [CHAT] ¡Has sido eliminado!
+[20:03:57] [Client thread/INFO]: [CHAT]  
+[20:03:57] [Client thread/INFO]: [CHAT] EQUIPO ELIMINADO » El equipo Verde Oscuro ha sido eliminado.
+[20:03:57] [Client thread/INFO]: [CHAT]  
+[20:03:57] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[20:03:57] [Client thread/INFO]: [CHAT]                                  BedWars
+[20:03:57] [Client thread/INFO]: [CHAT]                       ¡El Equipo Rojo ha ganado!
+[20:03:57] [Client thread/INFO]: [CHAT]                       xFxmboyCheater, Yper6930
+[20:03:57] [Client thread/INFO]: [CHAT]   
+[20:03:57] [Client thread/INFO]: [CHAT]                 1er Asesino - xFxmboyCheater - 9
+[20:03:57] [Client thread/INFO]: [CHAT]                     2do Asesino - Lvzyy777 - 4
+[20:03:57] [Client thread/INFO]: [CHAT]                      3er Asesino - bony22 - 2
+[20:03:57] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[20:03:58] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[20:03:58] [Client thread/INFO]: [CHAT]                       Recompensas Obtenidas
+[20:03:58] [Client thread/INFO]: [CHAT]  
+[20:03:58] [Client thread/INFO]: [CHAT]   » 225 Experiencia
+[20:03:58] [Client thread/INFO]: [CHAT]   » +675 Experiencia (x4 por vyhi)
+[20:03:58] [Client thread/INFO]: [CHAT]  
+[20:03:58] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[20:04:00] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[20:04:00] [Client thread/INFO]: [CHAT]  
+[20:04:00] [Client thread/INFO]: [CHAT]                       Jugar de nuevo - Salir
+[20:04:00] [Client thread/INFO]: [CHAT]  
+[20:04:00] [Client thread/INFO]: [CHAT] ????????????????????????????????????????????????????????????????????????
+[20:04:10] [Client thread/INFO]: Stopping!
+[20:04:10] [Client thread/INFO]: SoundSystem shutting down...
+[20:04:10] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
